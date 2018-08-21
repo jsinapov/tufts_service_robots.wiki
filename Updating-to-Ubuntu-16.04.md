@@ -1,3 +1,5 @@
+Warning: Be sure to back up any work on the computer before you update it, as it will erase the disk.
+
 ## Preparing the Boot Drive
 If you already have a boot drive, skip this part.
 
@@ -7,5 +9,11 @@ Download [this Ubuntu .iso file](http://releases.ubuntu.com/16.04/ubuntu-16.04.5
 1. Insert the boot drive into a USB port on the laptop you are updating.
 2. Start up the laptop and hold F12.
 3. When the menu comes up, select the USB option.
+4. After it boots up, run the "Install Ubuntu" program on the desktop. 
+5. Select a language, connect to a wi-fi network (this can be done later as well, if you need a username and password it must be done elsewhere), choose to install updates and third party software.
+6. Choose to erase the disk. (This is the recommended option), then choose "Install now" and "Continue".
+7. Set up the settings on the next pages however you want. (Tufts Turtlebots use the username "turtlebot" and the standard passward. I've been naming the computers "turtlebot-[number]-[name]", as in "turtlebot-1-leonardo", but that isn't official yet.)
+8. When installation is finished, click "Restart now".
 
+## Setting everything up
 [WIP]
