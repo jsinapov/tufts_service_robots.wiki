@@ -19,9 +19,11 @@ Download [this Ubuntu .iso file](http://releases.ubuntu.com/16.04/ubuntu-16.04.5
 1. Connect to wi-fi again.
 2. Run [setup.sh from here](https://github.com/stillgreyfox/setup/blob/ros_master_x86/setup.sh) to install a lot of important packages. (You can just make a new file and paste it in yourself, then do ./setup.sh in the command line.)
 3. Open ~/.bashrc with the command line and add this to the end:
-'source /opt/ros/kinetic/setup.bash'
-4. Run the following commands:
-`apt-get install -f catkin`
-3. Create a catkin_ws folder in the home directory.
+'source /opt/ros/kinetic/setup.bash
+4. Close and re-open the terminal.
+5. Run the following commands to set up the catkin workspace.
+`mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws/
+catkin_make`
 
 [WIP]
