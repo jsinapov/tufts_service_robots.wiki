@@ -22,6 +22,7 @@ Download [this Ubuntu .iso file](http://releases.ubuntu.com/16.04/ubuntu-16.04.5
 'source /opt/ros/kinetic/setup.bash
 4. Close and re-open the terminal.
 5. Run the following commands to set up the catkin workspace.
+
 `mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/
 catkin_make`
