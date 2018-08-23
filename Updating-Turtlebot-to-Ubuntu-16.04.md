@@ -17,13 +17,41 @@ Download [this Ubuntu .iso file](http://releases.ubuntu.com/16.04/ubuntu-16.04.5
 
 ## Setting everything up
 1. Connect to wi-fi again.
-2. Run [setup.sh from here](https://github.com/stillgreyfox/setup/blob/ros_master_x86/setup.sh) to install a lot of important packages. (You can just make a new file and paste it in yourself, then do ./setup.sh in the command line.)
+2. Run [setup.sh from here](https://github.com/stillgreyfox/setup/blob/ros_master_x86/setup.sh) to install a lot of important packages. (You can just make a new file and paste it in yourself, then do ./setup.sh in the command line.) Install the additional tutorials packages as well.
 3. Open ~/.bashrc with the command line and add this to the end:
 'source /opt/ros/kinetic/setup.bash
 4. Close and re-open the terminal.
 5. Run the following commands to set up the catkin workspace and download this package and its dependancies.
 
-`mkdir -p ~/catkin_ws/src
+`sudo apt-get install -y linux-headers-generic
+
+sudo sh -c 'echo "deb-src http://us.archive.ubuntu.com/ubuntu/ xenial main restricted
+
+deb-src http://us.archive.ubuntu.com/ubuntu/ xenial-updates main restricted
+
+deb-src http://us.archive.ubuntu.com/ubuntu/ xenial-backports main restricted universe multiverse
+
+deb-src http://security.ubuntu.com/ubuntu xenial-security main restricted" > \
+
+  /etc/apt/sources.list.d/official-source-repositories.list'
+
+sudo apt-get update
+
+sudo apt-get install -y ros-kinetic-librealsense
+
+sudo apt-get install -y ros-kinetic-librealsense-camera
+
+sudo apt-get install -y ros-kinetic-turtlebot
+
+sudo apt-get install -y ros-kinetic-turtlebot-navigation
+
+sudo apt-get install -y ros-kinetic-turtlebot-apps
+
+sudo apt-get install -y ros-kinetic-turtlebot-interactions
+
+sudo apt-get install -y ros-kinetic-turtlebot-simulator
+
+mkdir -p ~/catkin_ws/src/dependencies
 
 cd ~/catkin_ws/
 
@@ -31,7 +59,11 @@ catkin_make
 
 cd src
 
-git clone https://github.com/wg-perception/people???`
+git clone https://github.com/jsinapov/tufts_service_robots.git
+
+cd dependencies
+
+git clone --branch kinetic https://github.com/wg-perception/people.git`
 
 6. 
 [WIP]
