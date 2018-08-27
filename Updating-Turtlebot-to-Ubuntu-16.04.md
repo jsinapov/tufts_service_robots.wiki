@@ -85,11 +85,11 @@ Download [this Ubuntu .iso file](http://releases.ubuntu.com/16.04/ubuntu-16.04.5
 
 7. cd back to the catkin_ws folder and do `catkin_make` to build everything.
 
-##Testing and troubleshooting
+## Testing and troubleshooting
 1. Test that the camera works first with 
 `
 roslaunch astra_launch astra.launch
 `
 If you get an error, try unplugging the sensor and plugging it in again.
 2. Test that the robot works by roslaunching turtlebot_bringup minimal.launch, turtlebot_navigation gmapping_demo.launch, and turtlebot_rviz_launchers view_teleop_navigation.launch
-3. Test the tbot2 launchers: tbot2_launch tbot2.launch, tbot2_launch 
+3. Test the tbot2 code: tbot2_launch tbot2.launch, tbot2_launch amcl_navigation.launch. Also launch tbot2_launch leg_detector while the others are running, and add the /visualization_marker topic to the RViz viewer to test if the leg detector works.
