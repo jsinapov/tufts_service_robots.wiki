@@ -58,6 +58,8 @@ sudo apt-get install -y ros-kinetic-turtlebot-interactions
 
 sudo apt-get install -y ros-kinetic-turtlebot-simulator
 
+sudo apt-get install -y ros-kinetic-audio-common
+
 sudo wget https://raw.githubusercontent.com/orbbec/ros_astra_camera/master/56-orbbec-usb.rules -P /etc/udev/rules.d/
 
 rosrun kobuki_ftdi create_udev_rules
