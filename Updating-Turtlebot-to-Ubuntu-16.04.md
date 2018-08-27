@@ -19,18 +19,21 @@ Download [this Ubuntu .iso file](http://releases.ubuntu.com/16.04/ubuntu-16.04.5
 1. Connect to wi-fi again.
 2. Run [setup.sh from here](https://github.com/stillgreyfox/setup/blob/ros_master_x86/setup.sh) to install a lot of important packages. (You can just make a new file and paste it in yourself, then do ./setup.sh in the command line.) Install the additional tutorials packages as well.
 3. Run these commands to set up the .bashrc:
-`sh -c "echo \"export TURTLEBOT_3D_SENSOR=astra\" >> ~/.bashrc"
+`
+sh -c "echo \"export TURTLEBOT_3D_SENSOR=astra\" >> ~/.bashrc"
 
 sh -c "echo \"source ~/catkin_ws/devel/setup.bash\" >> ~/.bashrc"
 
 sh -c "echo \"source /opt/ros/kinetic/setup.bash\" >> ~/.bashrc"
 
-sh -c "echo \"export TURTLEBOT_BATTERY=/sys/class/power_supply/BAT1\" >> ~/.bashrc"`
+sh -c "echo \"export TURTLEBOT_BATTERY=/sys/class/power_supply/BAT1\" >> ~/.bashrc"
+`
 
 4. Close and re-open the terminal.
 5. Run the following commands to set up the catkin workspace and download this package and its dependencies.
 
-`sudo apt-get install -y linux-headers-generic
+`
+sudo apt-get install -y linux-headers-generic
 
 sudo sh -c 'echo "deb-src http://us.archive.ubuntu.com/ubuntu/ xenial main restricted
 
@@ -82,11 +85,14 @@ cd dependencies
 
 git clone --branch kinetic https://github.com/wg-perception/people.git
 `
+
 7. cd back to the catkin_ws folder and do `catkin_make` to build everything.
 
 ##Testing and troubleshooting
 1. Test that the camera works first with 
-`roslaunch astra_launch astra.launch`
+`
+roslaunch astra_launch astra.launch
+`
 If you get an error, try unplugging the sensor and plugging it in again.
 2. Test that the robot works by roslaunching turtlebot_bringup minimal.launch, turtlebot_navigation gmapping_demo.launch, and turtlebot_rviz_launchers view_teleop_navigation.launch
 3. Test the tbot2 launchers: tbot2_launch tbot2.launch, tbot2_launch 
