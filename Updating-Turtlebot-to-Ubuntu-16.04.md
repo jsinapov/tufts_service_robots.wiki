@@ -28,7 +28,7 @@ sh -c "echo \"source /opt/ros/kinetic/setup.bash\" >> ~/.bashrc"
 sh -c "echo \"export TURTLEBOT_BATTERY=/sys/class/power_supply/BAT1\" >> ~/.bashrc"`
 
 4. Close and re-open the terminal.
-5. Run the following commands to set up the catkin workspace and download this package and its dependancies.
+5. Run the following commands to set up the catkin workspace and download this package and its dependencies.
 
 `sudo apt-get install -y linux-headers-generic
 
@@ -78,7 +78,13 @@ git clone https://github.com/jsinapov/tufts_service_robots.git
 
 cd dependencies
 
-git clone --branch kinetic https://github.com/wg-perception/people.git`
+git clone --branch kinetic https://github.com/wg-perception/people.git
+`
+7. cd back to the catkin_ws folder and do `catkin_make` to build everything.
 
-6. 
-[WIP]
+##Testing and troubleshooting
+1. Test that the camera works first with 
+`roslaunch astra_launch astra.launch`
+If you get an error, try unplugging the sensor and plugging it in again.
+2. Test that the robot works by roslaunching turtlebot_bringup minimal.launch, turtlebot_navigation gmapping_demo.launch, and turtlebot_rviz_launchers view_teleop_navigation.launch
+3. Test the tbot2 launchers: tbot2_launch tbot2.launch, tbot2_launch 
