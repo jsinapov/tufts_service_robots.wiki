@@ -19,72 +19,69 @@ Download [this Ubuntu .iso file](http://releases.ubuntu.com/16.04/ubuntu-16.04.5
 1. Connect to wi-fi again.
 2. Run [setup.sh from here](https://github.com/stillgreyfox/setup/blob/ros_master_x86/setup.sh) to install a lot of important packages. (You can just make a new file and paste it in yourself, then do ./setup.sh in the command line.) Install the additional tutorials packages as well.
 3. Run these commands to set up the .bashrc:
-`
-sh -c "echo \"export TURTLEBOT_3D_SENSOR=astra\" >> ~/.bashrc"
 
-sh -c "echo \"source ~/catkin_ws/devel/setup.bash\" >> ~/.bashrc"
+`sh -c "echo \"export TURTLEBOT_3D_SENSOR=astra\" >> ~/.bashrc"`
 
-sh -c "echo \"source /opt/ros/kinetic/setup.bash\" >> ~/.bashrc"
+`sh -c "echo \"source ~/catkin_ws/devel/setup.bash\" >> ~/.bashrc"`
 
-sh -c "echo \"export TURTLEBOT_BATTERY=/sys/class/power_supply/BAT1\" >> ~/.bashrc"
-`
+`sh -c "echo \"source /opt/ros/kinetic/setup.bash\" >> ~/.bashrc"`
+
+`sh -c "echo \"export TURTLEBOT_BATTERY=/sys/class/power_supply/BAT1\" >> ~/.bashrc"`
 
 4. Close and re-open the terminal.
 5. Run the following commands to set up the catkin workspace and download this package and its dependencies.
 
-`
-sudo apt-get install -y linux-headers-generic
+`sudo apt-get install -y linux-headers-generic`
 
-sudo sh -c 'echo "deb-src http://us.archive.ubuntu.com/ubuntu/ xenial main restricted
+`sudo sh -c 'echo "deb-src http://us.archive.ubuntu.com/ubuntu/ xenial main restricted`
 
-deb-src http://us.archive.ubuntu.com/ubuntu/ xenial-updates main restricted
+`deb-src http://us.archive.ubuntu.com/ubuntu/ xenial-updates main restricted`
 
-deb-src http://us.archive.ubuntu.com/ubuntu/ xenial-backports main restricted universe multiverse
+`deb-src http://us.archive.ubuntu.com/ubuntu/ xenial-backports main restricted universe multiverse`
 
-deb-src http://security.ubuntu.com/ubuntu xenial-security main restricted" > \
+`deb-src http://security.ubuntu.com/ubuntu xenial-security main restricted" > \`
 
-  /etc/apt/sources.list.d/official-source-repositories.list'
+  `/etc/apt/sources.list.d/official-source-repositories.list'`
 
-sudo apt-get update
+`sudo apt-get update`
 
-sudo apt-get install -y ros-kinetic-librealsense
+`sudo apt-get install -y ros-kinetic-librealsense`
 
-sudo apt-get install -y ros-kinetic-librealsense-camera
+`sudo apt-get install -y ros-kinetic-librealsense-camera`
 
-sudo apt-get install -y ros-kinetic-turtlebot
+`sudo apt-get install -y ros-kinetic-turtlebot`
 
-sudo apt-get install -y ros-kinetic-turtlebot-navigation
+`sudo apt-get install -y ros-kinetic-turtlebot-navigation`
 
-sudo apt-get install -y ros-kinetic-turtlebot-apps
+`sudo apt-get install -y ros-kinetic-turtlebot-apps`
 
-sudo apt-get install -y ros-kinetic-turtlebot-interactions
+`sudo apt-get install -y ros-kinetic-turtlebot-interactions`
 
-sudo apt-get install -y ros-kinetic-turtlebot-simulator
+`sudo apt-get install -y ros-kinetic-turtlebot-simulator`
 
-sudo apt-get install -y ros-kinetic-audio-common
+`sudo apt-get install -y ros-kinetic-audio-common`
 
-sudo wget https://raw.githubusercontent.com/orbbec/ros_astra_camera/master/56-orbbec-usb.rules -P /etc/udev/rules.d/
+`sudo wget https://raw.githubusercontent.com/orbbec/ros_astra_camera/master/56-orbbec-usb.rules -P /etc/udev/rules.d/`
 
-rosrun kobuki_ftdi create_udev_rules
+`rosrun kobuki_ftdi create_udev_rules`
 
-sudo service udev reload
+`sudo service udev reload`
 
-sudo service udev restart
+`sudo service udev restart`
 
-mkdir -p ~/catkin_ws/src/dependencies
+`mkdir -p ~/catkin_ws/src/dependencies`
 
-cd ~/catkin_ws/
+`cd ~/catkin_ws/`
 
-catkin_make
+`catkin_make`
 
-cd src
+`cd src`
 
-git clone https://github.com/jsinapov/tufts_service_robots.git
+`git clone https://github.com/jsinapov/tufts_service_robots.git`
 
-cd dependencies
+`cd dependencies`
 
-git clone --branch kinetic https://github.com/wg-perception/people.git
-`
+`git clone --branch kinetic https://github.com/wg-perception/people.git`
 
 7. cd back to the catkin_ws folder and do `catkin_make` to build everything.
 
