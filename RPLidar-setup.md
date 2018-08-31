@@ -6,6 +6,9 @@ Hardware:
 Software:
 
 1. cd into the src folder of your workspace, then install the code for the sensor with
-`$ git clone https://github.com/Slamtec/rplidar_ros.git`
+`mkdir dependencies`
+`cd dependencies`
+`git clone https://github.com/Slamtec/rplidar_ros.git`
 
-2. Todo: figure out TTY permissions thing again
+2. To set up the permissions to make it work, cd to the root folder, then do
+`sudo cp ~/catkin_ws/src/dependencies/rplidar_ros/scripts/rplidar.rules /etc/udev/rules.d`
